@@ -1,0 +1,96 @@
+.navbar{
+    /* border: 1px solid black; */
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.searchbar{
+    width: 400px;
+    border-radius: 5px;
+    box-shadow: 3px 3px 6px gray;
+    border: none;
+    padding-left: 20px;
+}
+.btn{
+    box-shadow: 2px 2px 5px gray;
+}
+
+.searchbar:focus{
+    outline: none;
+    background-color: aquamarine;
+}
+
+.food-container{
+    
+    width: 90%;
+    /* border: 1px solid black; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 10px;
+    margin: auto;
+    margin-top: 40px;
+
+}
+
+.foods{
+    width: 240px;
+    height: 350px;
+    padding: 10px;
+    /* border: 1px solid black; */
+    box-shadow: 2px 3px 6px gray;
+    border-radius: 10px;
+    background-color: rgb(255, 237, 206);
+    /* margin: auto; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    gap: 20px
+    
+}
+
+.food-img{
+    width: 100%;
+}
+
+.food-name{
+    text-align: center;
+    font-size: x-large;
+}
+.ingred-name{
+    text-align: center;
+    font-size:xx-large;
+}
+.ingred{
+    text-align: center;
+    font-size: 18px;
+}
+.food-detail{
+    width: 440px;
+    padding: 20px;
+    /* border: 1px solid black; */
+    box-shadow: 2px 3px 6px gray;
+    border-radius: 10px;
+    background-color: rgb(255, 237, 206);
+    /* margin: auto; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    gap: 20px
+}
+
+.details-container{
+    width: 90%;
+    /* border: 1px solid black; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 10px;
+    margin: auto;
+    margin-top: 40px;
+}
